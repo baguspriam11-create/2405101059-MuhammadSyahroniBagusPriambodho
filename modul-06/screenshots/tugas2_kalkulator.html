@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kalkulator Sederhana</title>
+</head>
+<body>
+
+    <h2>Kalkulator Sederhana</h2>
+
+    <p>
+        Bilangan 1:
+        <input type="number" id="bil1">
+    </p>
+
+    <p>
+        Bilangan 2:
+        <input type="number" id="bil2">
+    </p>
+
+    <p>
+        <button onclick="hitung('+')">+</button>
+        <button onclick="hitung('-')">-</button>
+        <button onclick="hitung('*')">×</button>
+        <button onclick="hitung('/')">/</button>
+    </p>
+
+    <p>
+        Hasil:
+        <input type="text" id="hasil" readonly>
+    </p>
+
+    <script>
+        function hitung(operator) {
+            var bil1 = Number(document.getElementById("bil1").value);
+            var bil2 = Number(document.getElementById("bil2").value);
+            var hasil;
+
+            if (document.getElementById("bil1").value === "" ||
+                document.getElementById("bil2").value === "") {
+                alert("Masukkan kedua bilangan terlebih dahulu!");
+                return;
+            }
+
+            switch (operator) {
+                case '+':
+                    hasil = bil1 + bil2;
+                    break;
+
+                case '-':
+                    hasil = bil1 - bil2;
+                    break;
+
+                case '*':
+                    hasil = bil1 * bil2;
+                    break;
+
+                case '/':
+                    if (bil2 === 0) {
+                        alert("Tidak bisa membagi dengan nol!");
+                        return;
+                    }
+                    hasil = bil1 / bil2;
+                    break;
+            }
+
+            document.getElementById("hasil").value = hasil;
+        }
+    </script>
+
+</body>
+</html>
