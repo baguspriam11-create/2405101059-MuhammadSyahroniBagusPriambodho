@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Servis Motor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kotak">
+    <h2>Formulir Servis Motor</h2>
+    <form action="simpan_motor.php" method="post">
+
+        <label for="nama_pemilik">Nama Pemilik</label>
+        <input type="text" id="nama_pemilik" name="nama_pemilik" maxlength="100" required>
+
+        <label for="no_hp">No. HP</label>
+        <input type="tel" id="no_hp" name="no_hp" maxlength="20" required>
+
+        <label for="no_polisi">No. Polisi</label>
+        <input type="text" id="no_polisi" name="no_polisi" maxlength="15" required>
+
+        <label for="merk_motor">Merk Motor</label>
+        <select id="merk_motor" name="merk_motor" required>
+            <option value="">-- Pilih --</option>
+            <option>Honda</option>
+            <option>Yamaha</option>
+            <option>Suzuki</option>
+            <option>Kawasaki</option>
+            <option>Lainnya</option>
+        </select>
+
+        <label for="jenis_servis">Jenis Servis</label>
+        <select id="jenis_servis" name="jenis_servis" required>
+            <option value="">-- Pilih --</option>
+            <option>Servis Ringan</option>
+            <option>Servis Besar</option>
+            <option>Ganti Oli</option>
+            <option>Tune Up</option>
+        </select>
+
+        <label for="tgl_servis">Tanggal Servis</label>
+        <input type="date" id="tgl_servis" name="tgl_servis" required>
+
+        <label for="keluhan">Keluhan</label>
+        <textarea id="keluhan" name="keluhan" rows="3" required></textarea>
+
+        <button type="submit">Simpan</button>
+        <button type="reset" class="abu">Reset</button>
+        <a href="index.php" class="tombol abu">Lihat Data</a>
+    </form>
+</div>
+</body>
+</html>

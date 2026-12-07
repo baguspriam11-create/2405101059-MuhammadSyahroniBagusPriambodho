@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Peminjaman Buku - Perpustakaan Kota Madiun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kotak">
+    <h2>Formulir Peminjaman Buku<br>Perpustakaan Kota Madiun</h2>
+    <form action="simpan_perpus.php" method="post">
+
+        <label for="no_anggota">No. Anggota</label>
+        <input type="text" id="no_anggota" name="no_anggota" maxlength="20" required>
+
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" maxlength="100" required>
+
+        <label for="alamat">Alamat</label>
+        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+        <label for="judul_buku">Judul Buku</label>
+        <input type="text" id="judul_buku" name="judul_buku" maxlength="150" required>
+
+        <label for="tgl_pinjam">Tanggal Pinjam</label>
+        <input type="date" id="tgl_pinjam" name="tgl_pinjam" required>
+
+        <label for="tgl_kembali">Tanggal Kembali</label>
+        <input type="date" id="tgl_kembali" name="tgl_kembali" required>
+
+        <button type="submit">Simpan</button>
+        <button type="reset" class="abu">Reset</button>
+        <a href="index.php" class="tombol abu">Lihat Data</a>
+    </form>
+</div>
+</body>
+</html>

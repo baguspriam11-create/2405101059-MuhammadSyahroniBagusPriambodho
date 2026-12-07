@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Pasien - Klinik Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kotak">
+    <h2>Formulir Pendaftaran Pasien<br>Klinik Sehat</h2>
+    <form action="simpan_klinik.php" method="post">
+
+        <label for="nama_pasien">Nama Pasien</label>
+        <input type="text" id="nama_pasien" name="nama_pasien" maxlength="100" required>
+
+        <label for="jenis_kelamin">Jenis Kelamin</label>
+        <select id="jenis_kelamin" name="jenis_kelamin" required>
+            <option value="">-- Pilih --</option>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <label for="tgl_lahir">Tanggal Lahir</label>
+        <input type="date" id="tgl_lahir" name="tgl_lahir" required>
+
+        <label for="alamat">Alamat</label>
+        <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+        <label for="no_hp">No. HP</label>
+        <input type="tel" id="no_hp" name="no_hp" maxlength="20" required>
+
+        <label for="poli">Poli Tujuan</label>
+        <select id="poli" name="poli" required>
+            <option value="">-- Pilih --</option>
+            <option>Poli Umum</option>
+            <option>Poli Gigi</option>
+            <option>Poli Anak</option>
+            <option>Poli KIA</option>
+        </select>
+
+        <label for="tgl_periksa">Tanggal Periksa</label>
+        <input type="date" id="tgl_periksa" name="tgl_periksa" required>
+
+        <label for="keluhan">Keluhan</label>
+        <textarea id="keluhan" name="keluhan" rows="3" required></textarea>
+
+        <button type="submit">Simpan</button>
+        <button type="reset" class="abu">Reset</button>
+        <a href="index.php" class="tombol abu">Lihat Data</a>
+    </form>
+</div>
+</body>
+</html>
