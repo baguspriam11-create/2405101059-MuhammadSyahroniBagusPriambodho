@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f2f2;
+    color: #351719;
+    padding-bottom: 40px;
+}
+
+.judul {
+    padding: 45px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, #260407, #790b19, #b5122b);
+    border-bottom: 5px solid #e32636;
+}
+
+.judul h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.judul h2 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.judul p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.container h3 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    color: #650b18;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(75, 0, 12, 0.12);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.table th {
+    background: #650b18;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.table th,
+.table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #eee0e2;
+    font-size: 13px;
+}
+
+.table tr:nth-child(even) {
+    background: #faf1f2;
+}
+
+.table tr:hover {
+    background: #f5dfe2;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.judul.service {
+    background: linear-gradient(135deg, #171011, #500610, #950c20);
+    border-bottom: 5px solid #ff303f;
+}
+
+.judul.service h1 {
+    color: #ff5966;
+}
+
+.judul.service + .container .table th {
+    background: #3b080e;
+}
+
+.judul.service + .container .table tr:hover {
+    background: #f8dadd;
+}
+
+.judul.klinik {
+    background: linear-gradient(135deg, #430610, #8e1026, #c51b37);
+    border-bottom: 5px solid #ff7180;
+}
+
+.judul.klinik h1 {
+    color: #ffe0e4;
+}
+
+.judul.klinik + .container .table th {
+    background: #790d20;
+}
+
+.judul.klinik + .container .table tr:hover {
+    background: #f8dfe3;
+}
+
+.btn-tambah {
+    display: inline-block;
+    padding: 10px 16px;
+    margin-bottom: 18px;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: 0.2s;
+}
+
+.btn-tambah:hover {
+    background: #1d4ed8;
+}
+
+.table td a {
+    display: inline-block;
+    padding: 7px 12px;
+    margin: 2px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.form-data {
+    max-width: 650px !important;
+    margin: 0 auto !important;
+    padding: 30px !important;
+    background: #fff !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.form-data .form-group {
+    margin-bottom: 18px;
+}
+
+.form-data label {
+    display: block;
+    margin-bottom: 8px;
+    color: #650b18;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-data input,
+.form-data textarea,
+.form-data select {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d8c6c8;
+    border-radius: 7px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    color: #351719;
+}
+
+.form-data input:focus,
+.form-data textarea:focus,
+.form-data select:focus {
+    outline: none;
+    border-color: #950c20;
+    box-shadow: 0 0 0 3px rgba(149, 12, 32, 0.12);
+}
+
+.form-data textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.form-actions button,
+.form-actions a {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.form-actions button {
+    background: #2563eb;
+    color: #fff;
+}
+
+.form-actions a {
+    background: #64748b;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .judul h1 {
+        font-size: 23px;
+    }
+
+    .judul h2 {
+        font-size: 15px;
+    }
+
+    .container {
+        margin-top: 25px;
+    }
+
+    .form-data {
+        padding: 20px !important;
+    }
+}
+
+.table td a.btn-edit {
+    background: #f59e0b;
+    color: #fff;
+}
+
+.table td a.btn-edit:hover {
+    background: #d97706;
+}
+
+.table td a.btn-hapus {
+    background: #dc2626;
+    color: #fff;
+}
+
+.table td a.btn-hapus:hover {
+    background: #b91c1c;
+}
+.btn-kembali {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 9px 16px;
+    margin-bottom: 18px;
+    border: 1px solid #790b19;
+    border-radius: 7px;
+    color: #790b19;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-kembali:hover {
+    background: #790b19;
+    color: #fff;
+}
