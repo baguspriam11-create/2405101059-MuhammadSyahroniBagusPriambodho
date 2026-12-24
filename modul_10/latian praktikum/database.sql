@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS unipma;
+USE unipma;
+CREATE TABLE IF NOT EXISTS mahasiswa (
+    nim VARCHAR(20) PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    alamat VARCHAR(200) NOT NULL,
+    kelas VARCHAR(20) NOT NULL
+);
